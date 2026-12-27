@@ -3,7 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ashik Mohammed — Senior DevOps & SRE Engineer</title>
+<title>Ashik Mohammed | SRE / Platform Engineer</title>
+<meta name="description" content="SRE and Platform Engineer with 11+ years on AWS and Linux. Terraform, ECS, and a 40%+ cut in monthly AWS spend. Open to Europe and Canada.">
+<link rel="canonical" href="https://ashikmhd-devops.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ashikmhd-devops.github.io/">
+<meta property="og:title" content="Ashik Mohammed | SRE / Platform Engineer">
+<meta property="og:description" content="SRE and Platform Engineer with 11+ years on AWS and Linux. Terraform, ECS, and a 40%+ cut in monthly AWS spend. Open to Europe and Canada.">
+<meta property="og:image" content="https://ashikmhd-devops.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
 <style>
@@ -825,6 +835,14 @@
     footer { padding: 1.5rem; }
   }
 
+  .case-row { margin-bottom: 0.75rem; }
+  .case-row strong { display: block; color: var(--accent2); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+  .arch { display: flex; align-items: stretch; gap: 0.5rem; margin-top: 1.25rem; }
+  .arch-box { flex: 1; border: 1px solid var(--border2); border-radius: 8px; padding: 0.75rem; font-size: 0.78rem; text-align: center; }
+  .arch-box.after { border-color: var(--accent2); }
+  .arch-box span { display: block; color: var(--muted); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.25rem; }
+  .arch-arrow { align-self: center; color: var(--accent); }
+
   svg { display: inline-block; vertical-align: middle; }
 </style>
 </head>
@@ -850,7 +868,7 @@
     <div class="hero-text">
       <div class="hero-badge">Available for SRE, DevOps & Platform Engineering roles</div>
       <h1>Ashik<br><span class="accent">Mohammed</span></h1>
-      <p class="hero-title">Senior DevOps Engineer · 11+ Years</p>
+      <p class="hero-title">SRE / Platform Engineer · AWS · Terraform · ECS<br>Cut monthly AWS spend by 40%+</p>
       <p class="hero-desc">
         I run production cloud infrastructure on AWS: multi-account remediation, Terraform environments as code, observability, and on-call ownership. Based in Kerala, India, open to relocation to Europe and Canada, with employer visa sponsorship.
       </p>
@@ -948,7 +966,6 @@
         <div class="skill-tags">
           <span class="skill-tag highlight">Terraform</span>
           <span class="skill-tag">Ansible</span>
-          <span class="skill-tag">CloudFormation</span>
         </div>
       </div>
 
@@ -956,7 +973,6 @@
         <div class="skill-cat-title">🐳 <span></span> Containers & Orchestration</div>
         <div class="skill-tags">
           <span class="skill-tag highlight">Docker</span>
-          <span class="skill-tag">Amazon ECS</span>
           <span class="skill-tag" title="Actively learning">Kubernetes / EKS (developing: migrating workloads onto a 107-tenant platform, first app live)</span>
         </div>
       </div>
@@ -976,8 +992,6 @@
         <div class="skill-tags">
           <span class="skill-tag">New Relic</span>
           <span class="skill-tag">ELK Stack</span>
-          <span class="skill-tag">CloudWatch</span>
-          <span class="skill-tag">IAM Hardening</span>
           <span class="skill-tag">Security Patching &amp; Compliance</span>
           <span class="skill-tag">Incident Response / RCA</span>
         </div>
@@ -988,10 +1002,6 @@
         <div class="skill-tags">
           <span class="skill-tag highlight">Linux</span>
           <span class="skill-tag">Windows Server</span>
-          <span class="skill-tag">Nginx</span>
-          <span class="skill-tag">TCP/IP</span>
-          <span class="skill-tag">VPC Networking</span>
-          <span class="skill-tag">DNS</span>
         </div>
       </div>
       <div class="skill-category fade-up">
@@ -1025,7 +1035,6 @@
           </div>
         </div>
       </div>
-      <p class="cert-issuer" style="margin-top:1rem;">Continuous learning: Terraform Associate preparation (Udemy) · Docker fundamentals (KodeKloud) · Introduction to GitOps, LFS169 (Linux Foundation) · DevOps CI/CD project (Udemy)</p>
     </div>
   </div>
 </section>
@@ -1035,14 +1044,21 @@
   <div class="section-inner">
     <div class="section-label fade-up">Featured Work</div>
     <h2 class="section-title fade-up">Projects & Case Studies</h2>
-    <p class="section-desc fade-up">Key infrastructure and automation initiatives delivered across enterprise and personal projects.</p>
+    <p class="section-desc fade-up">Key infrastructure and automation initiatives delivered in production.</p>
 
     <div class="projects-grid">
       <div class="project-card fade-up">
         <div class="project-year">Elsevier · Senior Systems Engineer</div>
         <div class="project-title">AWS Infrastructure Remediation & Modernization</div>
         <div class="project-desc">
-          Led remediation of legacy AWS infrastructure to an organisation-wide standard: separated 7 applications from a shared AWS account into separate AWS accounts, rebuilt environments as code with Terraform and Ansible, and reduced monthly AWS spend by over 40% while improving security and performance. Own security patching, compliance hardening and access governance across ~200 instances via AWS Systems Manager; improve monitoring and alerting with New Relic; carry weekly on-call ownership (0–1 incidents/month) with root cause analysis; mentor and lead 15 engineers. Currently helping migrate workloads onto a 107-tenant Amazon EKS platform, first application live.
+          <p class="case-row"><strong>Problem</strong>Legacy AWS infrastructure below the organisation-wide standard, with 7 applications in one shared account.</p>
+          <p class="case-row"><strong>Action</strong>Led the remediation: moved the applications into separate accounts and rebuilt environments as code with Terraform and Ansible.</p>
+          <p class="case-row"><strong>Result</strong>Monthly AWS spend down by over 40%, with better security and performance.</p>
+          <div class="arch" role="img" aria-label="Before: 7 applications in one shared AWS account. After: the 7 applications in separate AWS accounts, built with Terraform and Ansible.">
+            <div class="arch-box"><span>Before</span>1 shared account<br>7 applications</div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-box after"><span>After</span>Separate AWS accounts<br>Terraform + Ansible</div>
+          </div>
         </div>
         <div class="project-tags">
           <span class="project-tag">AWS</span>
@@ -1060,7 +1076,8 @@
         <div class="project-year">QBurst · 2020–2022</div>
         <div class="project-title">Big Data Platform Infrastructure</div>
         <div class="project-desc">
-          Designed and maintained scalable AWS architecture for a Big Data platform using Terraform IaC. Implemented CI/CD pipelines via Jenkins, custom Ansible roles for configuration management, and provided 24/7 on-call support ensuring SLA compliance.
+          <p class="case-row"><strong>Scope</strong>AWS architecture for a Big Data platform.</p>
+          <p class="case-row"><strong>Action</strong>Built it with Terraform, added Jenkins CI/CD and custom Ansible roles, and provided 24/7 on-call support.</p>
         </div>
         <div class="project-tags">
           <span class="project-tag">AWS</span>
@@ -1075,7 +1092,8 @@
         <div class="project-year">Urolime · 2018–2019</div>
         <div class="project-title">Production ECS Platform &amp; Inter-Region Disaster Recovery</div>
         <div class="project-desc">
-          Ran a production Amazon ECS platform for a ticketing application serving 4,000 customer companies. Architected a cross-region disaster recovery solution on AWS for business continuity and minimal RTO/RPO; built reusable Terraform templates and automated OS patching and deployments using Python and AWS Lambda.
+          <p class="case-row"><strong>Scope</strong>Production Amazon ECS platform for a ticketing application serving 4,000 customer companies.</p>
+          <p class="case-row"><strong>Action</strong>Ran the platform, designed inter-region disaster recovery, built reusable Terraform templates, and automated patching and deployments with Python and Lambda.</p>
         </div>
         <div class="project-tags">
           <span class="project-tag">AWS</span>
